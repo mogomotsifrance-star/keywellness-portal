@@ -7,7 +7,9 @@
 
 Key Wellness is a financial wellness portal for clients in Botswana. It helps users understand and improve their financial health through assessments, tools, coaching bookings, and progress tracking. The platform is built for a Botswana audience — currency is BWP (Pula), and the tone is warm, professional, and empowering.
 
-**Live site:** https://mogomotsifrance-star.github.io/keywellness-portal
+**Live site:** https://portal.keywellness.co.bw (GitHub Pages custom domain. The old
+`mogomotsifrance-star.github.io/keywellness-portal` address 301-redirects here, so
+checking a deploy against it shows only a redirect page and looks like a failed deploy)
 **Test site:** https://keywellness-portal.mogomotsifrance.workers.dev (a Cloudflare **Worker**, not Pages — see Deployment. Replaced Netlify, which ran out of credits)
 **Contact email:** wellness@keywellness.co.bw
 
@@ -128,7 +130,7 @@ backspace bytes into the repo copy. See BUILD-NOTES "Incident". The rule:
 
 There is no `.github/workflows` directory in this repo. GitHub Pages serves the
 `main` branch directly, so **every file committed to `main` is publicly
-readable** at the Pages URL — `.assetsignore` does not apply there. The SQL
+readable** at `portal.keywellness.co.bw` — `.assetsignore` does not apply there. The SQL
 files and internal docs on `main` are readable today.
 
 ---
